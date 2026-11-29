@@ -64,7 +64,7 @@
   "devDependencies": {
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2008",
     "husky": "9.1.7",
     "rimraf": "6.1.4",
     "typescript": "6.0.3",
