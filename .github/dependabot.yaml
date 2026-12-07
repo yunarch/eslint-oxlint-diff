@@ -3,6 +3,7 @@ updates:
   - package-ecosystem: 'bun'
     directory: '/'
     versioning-strategy: increase
+    open-pull-requests-limit: 10
     cooldown:
       default-days: 7
     schedule:
@@ -32,6 +33,7 @@ updates:
           - 'jsonc-parser'
   - package-ecosystem: 'github-actions'
     directory: '/'
+    open-pull-requests-limit: 10
     cooldown:
       default-days: 7
     schedule:
